@@ -1,0 +1,16 @@
+# Python
+venv/
+*.pyc
+__pycache__/
+
+# Databases
+*.db
+*.sqlite
+
+# IDEs
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
